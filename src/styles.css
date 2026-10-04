@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+
+:root { font-family: 'Avenir Next', 'Helvetica Neue', sans-serif; color: #1d211e; background: #f4f2ec; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+.mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+.grain { background-image: radial-gradient(#1d211e 0.55px, transparent 0.55px); background-size: 7px 7px; opacity: .05; pointer-events: none; }
+.squiggle { text-decoration: underline; text-decoration-color: #e6bc39; text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.table-scroll::-webkit-scrollbar { height: 8px; width: 8px; }
+.table-scroll::-webkit-scrollbar-thumb { background: #c7c3b8; }
+.focus-ring:focus-visible { outline: 3px solid #e6bc39; outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) { .lift { transition: transform .16s ease, background .16s ease; } .lift:active { transform: translateY(1px); } .drop-pulse { animation: pulse 2.6s ease-in-out infinite; } }
+@keyframes pulse { 50% { border-color: #e6bc39; background: #fffdf2; } }
